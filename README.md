@@ -1,83 +1,49 @@
+# Marcelo Andrade
 
-# 👨🏻‍💻 Marcelo Andrade
+**Software Developer | IT Analyst**
 
-**`Estudante de ADS`**
+São Paulo, Brazil · Systems Analysis and Development student at Mackenzie Presbyterian University
 
-Olá, me chamo Marcelo Andrade, tenho 21 anos e moro em São Paulo. Completei o ensino médio na E.E Presidente Kennedy e hoje estou cursando Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie. Gosto muito de tecnologia e, principalmente, de programação. Estou sempre tentando aprender coisas novas e evoluir como desenvolvedor, colocando em prática tudo que estudo e buscando transformar ideias em projetos reais.
+[LinkedIn](https://www.linkedin.com/in/marcelo-leite-de-andrade-neto/) · [Portfolio](https://marceloandrade.vercel.app/)
 
+## About me
 
+I'm an IT analyst and software developer with hands-on experience building web applications, integrating REST APIs, working with relational databases and automating business processes.
 
+My work combines software development with practical business needs. I'm particularly interested in backend development, system integration, software engineering and applied artificial intelligence.
 
----
+## Technologies
 
-### 🤖 Linguagens e Tecnologias
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, SQL |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend & integration | Node.js, Express, REST APIs, Webhooks |
+| Databases | PostgreSQL, Supabase, Redis |
+| Development tools | Git, GitHub, Postman, Vercel |
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
+## Selected projects
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Task Reminder Bot](https://github.com/omarceloandradee/task-reminder-bot) | Telegram bot for task management and scheduled reminders with natural-language commands. | Python, Telegram Bot API, PostgreSQL, Supabase |
+| [ApexFlow](https://github.com/omarceloandradee/apex_flow) | Client-side project management MVP with Kanban boards, dashboards and local persistence. | React, Vite, Tailwind CSS |
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+## Professional interests
 
-<br/>
-<br/>
+- Backend and full-stack software development
+- API design and system integration
+- Relational database design and data processing
+- Process automation and applied AI
 
-### 📊 Estatísticas
+## Education & continuous learning
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=omarceloandradee&show_icons=true&theme=github_dark&include_all_commits=true&locale=pt-br" 
-  />
+- **Mackenzie Presbyterian University** — Systems Analysis and Development (2025–2027, expected)
+- **Alura** — Completed coursework in PostgreSQL, relational database modeling, Git, GitHub and programming logic.
+- Currently strengthening my TypeScript skills and software engineering fundamentals.
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarceloandradee&theme=github_dark&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+## Let's connect
 
-<br clear="both">
+I'm interested in software development, systems integration and other technology opportunities where I can contribute, learn and grow.
 
----
-
-<img src="https://raw.githubusercontent.com/omarceloandradee/omarceloandradee/output/snake.svg" alt="Snake animation" />
+[LinkedIn](https://www.linkedin.com/in/marcelo-leite-de-andrade-neto/) · [Portfolio](https://marceloandrade.vercel.app/)
