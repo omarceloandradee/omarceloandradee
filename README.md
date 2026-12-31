@@ -5,179 +5,168 @@
 <p align="center">São Paulo, Brazil · Systems Analysis and Development @ Mackenzie</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marcelo-leite-de-andrade-neto/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://marceloandrade.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-475569?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/marcelo-leite-de-andrade-neto/"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://marceloandrade.vercel.app/"><strong>Portfolio</strong></a>
 </p>
 
 ## About me
 
-I'm an IT analyst and software developer with practical experience in web applications, REST API integrations, relational databases and business process automation.
+I'm a software developer and IT analyst in my final semester of Systems Analysis and Development at Mackenzie Presbyterian University.
 
-I'm interested in building reliable software that solves real business problems, with a focus on backend development, systems integration and applied artificial intelligence.
+I build web applications, system integrations, and automated workflows to solve real-world business problems. My interests include software engineering, backend development, databases, and artificial intelligence.
 
-## Tech stack
+## Selected projects
+
+### [Novelo](https://github.com/omarceloandradee/novelo)
+
+Full-stack marketing reporting platform for managing client portfolios, monthly and consolidated reports, and controlled public sharing. Includes authentication, database authorization, PDF export, and an isolated read-only demonstration.
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL`
+
+[Live demo](https://novelo-demo.vercel.app/)
+
+### [Task Reminder Bot 2.0](https://github.com/omarceloandradee/task-reminder-bot)
+
+Telegram bot for task management and scheduled reminders, with deterministic natural-language parsing and persistent task and reminder delivery state.
+
+`Python` · `Telegram Bot API` · `PostgreSQL` · `Supabase`
+
+[Open on Telegram](https://t.me/AutomatedTaskReminder_Bot)
+
+### [Portfolio](https://github.com/omarceloandradee/portfolio)
+
+Bilingual professional website presenting personal projects, selected professional work, and integration and automation case studies. Features responsive layouts, light and dark themes, accessibility, technical SEO, and automated browser tests.
+
+`HTML5` · `CSS3` · `JavaScript` · `Playwright` · `Vercel`
+
+[Live website](https://marceloandrade.vercel.app/)
+
+## Technologies & tools
 
 **Languages**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/python.svg" alt="Python" title="Python" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/javascript.svg" alt="JavaScript" title="JavaScript" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/typescript.svg" alt="TypeScript" title="TypeScript" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/java.svg" alt="Java" title="Java" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/php.svg" alt="PHP" title="PHP" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/sql.svg" alt="SQL" title="SQL" width="42" height="42" />
 </p>
 
-JavaScript · TypeScript · Python · SQL
+Python · JavaScript · TypeScript · Java · PHP · SQL
 
 **Frontend**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/html5.svg" alt="HTML5" title="HTML5" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/css3.svg" alt="CSS3" title="CSS3" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/react.svg" alt="React" title="React" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%23e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%231f2328" />
-    <img src="https://api.iconify.design/simple-icons/nextdotjs.svg?color=%237c8798" alt="Next.js" title="Next.js" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/nextjs.svg" alt="Next.js" title="Next.js" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/vite.svg" alt="Vite" title="Vite" width="42" height="42" />
 </p>
 
-HTML · CSS · React · Next.js · Tailwind CSS
+HTML5 · CSS3 · React · Next.js · Tailwind CSS · Vite
 
-**Backend & databases**
+**Backend**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/nodejs.svg" alt="Node.js" title="Node.js" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/express.svg?color=%23e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/express.svg?color=%231f2328" />
-    <img src="https://api.iconify.design/simple-icons/express.svg?color=%237c8798" alt="Express" title="Express" width="44" height="44" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="44" height="44" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/express.svg" alt="Express" title="Express" width="42" height="42" />
 </p>
 
-Node.js · Express · PostgreSQL · Supabase · Redis  
-REST APIs · Webhooks
+Node.js · Express
+
+**Databases**
+
+<p>
+  <img src="assets/stack/devicon/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/supabase.svg" alt="Supabase" title="Supabase" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/mysql.svg" alt="MySQL" title="MySQL" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/redis.svg" alt="Redis" title="Redis" width="42" height="42" />
+</p>
+
+PostgreSQL · Supabase · MySQL · Redis
+
+**Integrations & automation**
+
+<p>
+  <img src="assets/stack/material/api.svg" alt="REST APIs" title="REST APIs" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/lucide/webhook.svg" alt="Webhooks" title="Webhooks" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/simpleicons/telegram.svg" alt="Telegram Bot API" title="Telegram Bot API" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/n8n.svg" alt="n8n" title="n8n" width="42" height="42" />
+</p>
+
+REST APIs · Webhooks · Telegram Bot API · n8n
+
+**Testing**
+
+<p>
+  <img src="assets/stack/devicon/playwright.svg" alt="Playwright" title="Playwright" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/pytest.svg" alt="Pytest" title="Pytest" width="42" height="42" />
+</p>
+
+Playwright · Pytest
+
+**Infrastructure**
+
+<p>
+  <img src="assets/stack/devicon/git.svg" alt="Git" title="Git" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/github.svg" alt="GitHub" title="GitHub" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/docker.svg" alt="Docker" title="Docker" width="42" height="42" />
+  &nbsp;
+  <img src="assets/stack/devicon/vercel.svg" alt="Vercel" title="Vercel" width="42" height="42" />
+</p>
+
+Git · GitHub · GitHub Actions · Docker · Vercel
 
 **Development tools**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/postman.svg" alt="Postman" title="Postman" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/github.svg?color=%23e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/github.svg?color=%231f2328" />
-    <img src="https://api.iconify.design/simple-icons/github.svg?color=%237c8798" alt="GitHub" title="GitHub" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/vscode.svg" alt="VS Code" title="VS Code" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/intellij.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="42" height="42" />
   &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/vercel.svg?color=%23e6edf3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/simple-icons/vercel.svg?color=%231f2328" />
-    <img src="https://api.iconify.design/simple-icons/vercel.svg?color=%237c8798" alt="Vercel" title="Vercel" width="44" height="44" />
-  </picture>
+  <img src="assets/stack/devicon/figma.svg" alt="Figma" title="Figma" width="42" height="42" />
 </p>
 
-Git · GitHub · Postman · Vercel
+Postman · VS Code · IntelliJ IDEA · Figma
 
-## Selected projects
+## Professional experience
 
-### [Task Reminder Bot](https://github.com/omarceloandradee/task-reminder-bot)
+- Web development, technical SEO, and responsive digital experiences.
+- REST API integrations, CRM workflows, data processing, and business process automation.
+- Form integrations: FormSubmit and Web3Forms.
+- Platforms and services: Kommo CRM, Email Parsing, Web Forms, Salesbot, and WhatsApp Business.
 
-Telegram bot for task management and scheduled reminders using natural-language commands.
-
-`Python` · `Telegram Bot API` · `PostgreSQL` · `Supabase`
-
-### [ApexFlow](https://github.com/omarceloandradee/apex_flow)
-
-Client-side project management MVP featuring Kanban boards, dashboards and local persistence.
-
-`React` · `Vite` · `Tailwind CSS`
-
-## Professional focus
-
-- Backend and full-stack development
-- REST APIs and system integration
-- Relational database design and data processing
-- Process automation and applied AI
-
-## Education & continuous learning
-
-- **Mackenzie Presbyterian University** — Systems Analysis and Development (2025–2027, expected)
-- **Alura** — Completed coursework in PostgreSQL, relational database modeling, Git, GitHub and programming logic.
-- **Currently learning:** TypeScript and software engineering fundamentals.
-
-## GitHub contributions
-
-<p align="center">
-  <img width="100%" alt="Snake animation of GitHub contributions" src="https://raw.githubusercontent.com/omarceloandradee/omarceloandradee/output/snake.svg" />
-</p>
+Selected professional work and integration case studies are available in my [portfolio](https://marceloandrade.vercel.app/).
 
 ---
 
-<p align="center">Open to opportunities in software development, systems integration and technology.</p>
-<p align="center"><a href="https://www.linkedin.com/in/marcelo-leite-de-andrade-neto/">Let's connect on LinkedIn</a></p>
+[Icon attribution and licenses](assets/stack/ATTRIBUTION.md)
