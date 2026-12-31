@@ -14,7 +14,7 @@
 
 I'm a software developer and IT analyst in my final semester of Systems Analysis and Development at Mackenzie Presbyterian University.
 
-I build web applications, system integrations, and automated workflows to solve real-world business problems. My interests include software engineering, backend development, databases, and artificial intelligence.
+I build web applications, system integrations, and automated workflows to solve real-world business problems. In my personal projects, I explore application architecture, security, automated testing, version control, and software deployment. My interests include software engineering, artificial intelligence, and automation.
 
 ## Selected projects
 
@@ -30,7 +30,7 @@ Full-stack marketing reporting platform for managing client portfolios, monthly 
 
 Telegram bot for task management and scheduled reminders, with deterministic natural-language parsing and persistent task and reminder delivery state.
 
-`Python` · `Telegram Bot API` · `PostgreSQL` · `Supabase`
+`Python` · `Telegram Bot API` · `Supabase` · `PostgreSQL`
 
 [Open on Telegram](https://t.me/AutomatedTaskReminder_Bot)
 
@@ -38,7 +38,9 @@ Telegram bot for task management and scheduled reminders, with deterministic nat
 
 Bilingual professional website presenting personal projects, selected professional work, and integration and automation case studies. Features responsive layouts, light and dark themes, accessibility, technical SEO, and automated browser tests.
 
-`HTML5` · `CSS3` · `JavaScript` · `Playwright` · `Vercel`
+`HTML5` · `CSS3` · `JavaScript`
+
+Quality and deployment: `Playwright` · `Vercel`
 
 [Live website](https://marceloandrade.vercel.app/)
 
