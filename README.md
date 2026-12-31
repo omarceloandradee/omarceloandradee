@@ -16,6 +16,8 @@ I'm a software developer and IT analyst in my final semester of Systems Analysis
 
 I build web applications, system integrations, and automated workflows to solve real-world business problems. In my personal projects, I explore application architecture, security, automated testing, version control, and software deployment. My interests include software engineering, artificial intelligence, and automation.
 
+I am a self-directed learner who values continuous learning. I expand my knowledge through technical documentation, independent study, and hands-on projects. I use AI-assisted tools to support research and development, with an emphasis on software quality and solution validation.
+
 ## Selected projects
 
 ### [Novelo](https://github.com/omarceloandradee/novelo)
@@ -73,7 +75,11 @@ Python · JavaScript · TypeScript · Java · PHP · SQL
   &nbsp;
   <img src="assets/stack/devicon/react.svg" alt="React" title="React" width="42" height="42" />
   &nbsp;
-  <img src="assets/stack/devicon/nextjs.svg" alt="Next.js" title="Next.js" width="42" height="42" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/devicon/nextjs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/devicon/nextjs-light.svg" />
+    <img src="assets/stack/devicon/nextjs.svg" alt="Next.js" title="Next.js" width="42" height="42" />
+  </picture>
   &nbsp;
   <img src="assets/stack/devicon/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="42" height="42" />
   &nbsp;
@@ -87,7 +93,11 @@ HTML5 · CSS3 · React · Next.js · Tailwind CSS · Vite
 <p>
   <img src="assets/stack/devicon/nodejs.svg" alt="Node.js" title="Node.js" width="42" height="42" />
   &nbsp;
-  <img src="assets/stack/devicon/express.svg" alt="Express" title="Express" width="42" height="42" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/devicon/express-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/devicon/express-light.svg" />
+    <img src="assets/stack/devicon/express.svg" alt="Express" title="Express" width="42" height="42" />
+  </picture>
 </p>
 
 Node.js · Express
@@ -135,13 +145,21 @@ Playwright · Pytest
 <p>
   <img src="assets/stack/devicon/git.svg" alt="Git" title="Git" width="42" height="42" />
   &nbsp;
-  <img src="assets/stack/devicon/github.svg" alt="GitHub" title="GitHub" width="42" height="42" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/devicon/github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/devicon/github-light.svg" />
+    <img src="assets/stack/devicon/github.svg" alt="GitHub" title="GitHub" width="42" height="42" />
+  </picture>
   &nbsp;
   <img src="assets/stack/devicon/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="42" height="42" />
   &nbsp;
   <img src="assets/stack/devicon/docker.svg" alt="Docker" title="Docker" width="42" height="42" />
   &nbsp;
-  <img src="assets/stack/devicon/vercel.svg" alt="Vercel" title="Vercel" width="42" height="42" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/devicon/vercel-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/devicon/vercel-light.svg" />
+    <img src="assets/stack/devicon/vercel.svg" alt="Vercel" title="Vercel" width="42" height="42" />
+  </picture>
 </p>
 
 Git · GitHub · GitHub Actions · Docker · Vercel
