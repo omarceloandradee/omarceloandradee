@@ -14,15 +14,15 @@
 
 I'm a software developer and IT analyst in my final semester of Systems Analysis and Development at Mackenzie Presbyterian University.
 
-I build web applications, system integrations, and automated workflows to solve real-world business problems. In my personal projects, I explore application architecture, security, automated testing, version control, and software deployment. My interests include software engineering, artificial intelligence, and automation.
+I work with web applications, APIs, databases, and CRM integrations. My personal projects are where I put software architecture, security, testing, and deployment into practice. I'm particularly interested in software engineering, AI, and automation.
 
-I am a self-directed learner who values continuous learning. I expand my knowledge through technical documentation, independent study, and hands-on projects. I use AI-assisted tools to support research and development, with an emphasis on software quality and solution validation.
+I like learning on my own through documentation, courses, videos, and personal projects. I use AI tools for research and to speed up development, and I review and test what I implement.
 
 ## Selected projects
 
 ### [Novelo](https://github.com/omarceloandradee/novelo)
 
-Full-stack marketing reporting platform for managing client portfolios, monthly and consolidated reports, and controlled public sharing. Includes authentication, database authorization, PDF export, and an isolated read-only demonstration.
+I built Novelo to manage marketing reports, client records, and report sharing. It includes monthly and consolidated reports, authentication, and PDF export. The demo uses fictional data.
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL`
 
@@ -30,7 +30,7 @@ Full-stack marketing reporting platform for managing client portfolios, monthly 
 
 ### [Task Reminder Bot 2.0](https://github.com/omarceloandradee/task-reminder-bot)
 
-Telegram bot for task management and scheduled reminders, with deterministic natural-language parsing and persistent task and reminder delivery state.
+A Telegram bot that manages tasks and schedules reminders from Portuguese commands. It keeps tasks and reminder delivery state in PostgreSQL.
 
 `Python` · `Telegram Bot API` · `Supabase` · `PostgreSQL`
 
@@ -38,7 +38,7 @@ Telegram bot for task management and scheduled reminders, with deterministic nat
 
 ### [Portfolio](https://github.com/omarceloandradee/portfolio)
 
-Bilingual professional website presenting personal projects, selected professional work, and integration and automation case studies. Features responsive layouts, light and dark themes, accessibility, technical SEO, and automated browser tests.
+My personal website, with projects, professional work, and examples of integrations and automations. It is available in Portuguese and English and includes responsive layouts, theme switching, and browser tests.
 
 `HTML5` · `CSS3` · `JavaScript`
 
@@ -185,7 +185,7 @@ Postman · VS Code · IntelliJ IDEA · Figma
 - Form integrations: FormSubmit and Web3Forms.
 - Platforms and services: Kommo CRM, Email Parsing, Web Forms, Salesbot, and WhatsApp Business.
 
-Selected professional work and integration case studies are available in my [portfolio](https://marceloandrade.vercel.app/).
+More examples of my work are available in my [portfolio](https://marceloandrade.vercel.app/).
 
 ---
 
