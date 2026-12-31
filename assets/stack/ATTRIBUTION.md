@@ -7,6 +7,6 @@ The 33 technology icons follow the [portfolio technology inventory](https://gith
 - `lucide/webhook.svg`: Lucide Static v0.468.0 — [ISC](lucide/LICENSE).
 - `simpleicons/telegram.svg`: Simple Icons v16.42.0 — [CC0 1.0](simpleicons/LICENSE.md).
 
-Original colored variants are used where available, including Supabase, Playwright, VS Code, Figma, PHP, Vite, Python, Java, and IntelliJ IDEA. Next.js, Express, REST APIs, Webhooks, GitHub, and Vercel retain a neutral color for legibility on light and dark backgrounds. The Telegram icon is recolored blue; its geometry is unchanged.
+Original colored variants are used where available, including Supabase, Playwright, VS Code, Figma, PHP, Vite, Python, Java, and IntelliJ IDEA. Next.js, Express, REST APIs, Webhooks, GitHub, and Vercel retain a neutral color for legibility on light and dark backgrounds. The Telegram icon is recolored blue; the blue elements of SQL, MySQL, and Java are brightened for dark-mode contrast. Icon geometry is unchanged.
 
 The names and groups follow the [portfolio technology inventory](https://github.com/omarceloandradee/portfolio/blob/main/portfolio-technologies.md).
